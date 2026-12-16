@@ -225,6 +225,7 @@ jupyter notebook
 
 Open `demo.ipynb` in the Jupyter interface.
 
+
 ## 7. Running the Demo
 
 The `demo.ipynb` notebook demonstrates the candidate matching workflow.
@@ -238,11 +239,29 @@ It uses the saved model artifacts and candidate profiles to:
 5. Predict positive-class probabilities using the trained neural network.
 6. Rank the 1,500 candidate profiles.
 
-Run the notebook cells in order using **Run → Run All Cells**.
+### Providing a Job Description
+
+When you run the notebook, the final cell allows you to enter a job description.
+
+For example:
+
+```python
+# Enter a job description here.
+jd_input = """
+We are looking for a Data Analyst with 3 years of experience.
+Strong SQL, Python, Excel and Tableau skills are required.
+Experience with data analysis, reporting and dashboards is desirable.
+"""
+```
+
+You can replace this example with any job description you want to test.
+
+Run the notebook cells in order using **Run → Run All Cells**. When the final cell executes, the system processes the provided job description and displays the ranked candidates.
 
 The output includes candidate information, semantic similarity, skill matching scores, classifier probabilities, and ranked candidates.
 
 **Important:** The classifier probability represents the model's predicted probability for the proxy positive class. It should not be interpreted as the probability that a real recruiter will select a candidate.
+
 
 ## 8. Reproducibility
 
