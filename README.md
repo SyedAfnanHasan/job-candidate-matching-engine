@@ -246,12 +246,9 @@ When you run the notebook, the final cell allows you to enter a job description.
 For example:
 
 ```python
-# Enter a job description here.
-jd_input = """
 We are looking for a Data Analyst with 3 years of experience.
 Strong SQL, Python, Excel and Tableau skills are required.
 Experience with data analysis, reporting and dashboards is desirable.
-"""
 ```
 
 You can replace this example with any job description you want to test.
