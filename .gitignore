@@ -225,7 +225,6 @@ __marimo__/
 # Project-specific exclusions
 clean_test_env/
 djinni_dataset/
-working_dataset/
 demo_clean_test.ipynb
 
 # macOS files
@@ -234,5 +233,4 @@ demo_clean_test.ipynb
 # Original assignment brief
 NLP Practical Assessment Sose2026.pdf
 
-# Candidate-level data
-artifacts/candidates.joblib
+
